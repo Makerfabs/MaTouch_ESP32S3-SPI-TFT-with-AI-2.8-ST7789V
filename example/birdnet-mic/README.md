@@ -2,8 +2,6 @@
 
 Bird audio capture and display firmware for the **Makerfabs MaTouch ESP32-S3 SPI TFT with AI 2.8-inch ST7789V**. The board streams audio over Wi-Fi to BirdNET-Go on a Windows computer and displays new detection results. **Bird identification runs on the computer; the ESP32 does not run the recognition model.**
 
-This project is based on [Sukecz/esp32-birdnet-mic](https://github.com/Sukecz/esp32-birdnet-mic). The original MIT license and copyright notice are retained.
-
 ## Hardware and features
 
 - ESP32-S3 with 16 MB flash and 8 MB OPI PSRAM.
