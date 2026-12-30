@@ -1,0 +1,5 @@
+
+#audio_settings{table-layout:fixed}
+#sel_mic_format{width:100%;min-width:0;max-width:360px}
+#sel_time_zone_mode{width:min(100%,320px);max-width:100%}
+#in_time_zone_rule{width:min(100%,420px);max-width:100%}

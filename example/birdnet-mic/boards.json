@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "notes": "MaTouch streaming target: ESP32-S3, 16 MB flash, 8 MB OPI PSRAM. SD recording, battery/power controls, antenna selection, MQTT and OTA are removed.",
+  "boards": [
+    {
+      "id": "matouch",
+      "name": "MaTouch ESP32-S3 2.8-inch",
+      "chip": "ESP32-S3",
+      "fqbn": "esp32:esp32:esp32s3",
+      "flash_bytes": 16777216,
+      "sram_bytes": 524288,
+      "psram_bytes": 8388608,
+      "psram_option": "opi",
+      "ota_slot_bytes": 3145728,
+      "lto": false,
+      "partition_csv": null,
+      "static_data_limit_bytes": 327680,
+      "sources": [
+        "https://wiki.makerfabs.com/MaTouch_ESP32S3-SPI-TFT-with-AI-2.8-ST7789V.html"
+      ],
+      "default_options": "FlashSize=16M,PartitionScheme=app3M_fat9M_16MB"
+    }
+  ]
+}

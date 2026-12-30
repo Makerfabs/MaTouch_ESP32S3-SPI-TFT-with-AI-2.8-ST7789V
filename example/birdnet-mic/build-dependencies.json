@@ -1,0 +1,13 @@
+{
+  "arduino_cli": "1.5.0",
+  "core": {
+    "id": "esp32:esp32",
+    "version": "4.0.0-RC1"
+  },
+  "libraries": {
+    "ArduinoJson": "7.0.4"
+  },
+  "additional_urls": [
+    "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json"
+  ]
+}
